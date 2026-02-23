@@ -1,16 +1,43 @@
-# React + Vite
+# 🏋️ SkillMaster - The Impact Gym
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+## 📋 Overview
+SkillMaster is a full-stack skill-sharing platform where users can book sessions with expert mentors or become mentors themselves. Built with a unique gym-themed UI to make learning feel like a workout!
 
-Currently, two official plugins are available:
+## ✨ Features
+- **Dual User Roles**: Join as a Learner or Mentor
+- **Skill Marketplace**: Browse and book skill sessions
+- **Dashboard**: Personalized views for learners and mentors
+- **Booking System**: Schedule sessions with mentors
+- **Reviews & Ratings**: Share your learning experience
+- **Gym-Themed UI**: Dark theme with purple gradients and neon effects
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## Tech Stack
+**Frontend:**
+- React 18 + Vite
+- React Router v6
+- Context API for state management
+- Gym-themed custom CSS
 
-## React Compiler
+**Backend:**
+- Node.js + Express
+- MongoDB with Mongoose
+- JWT Authentication
+- Stripe Payment Integration
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+**Key Achievements**
+- Built a complete authentication system with role-based access
+- Implemented complex state management using Context API
+- Created responsive gym-themed UI without external libraries
+- Integrated Stripe for secure payments
+- Developed RESTful API with MongoDB
 
-## Expanding the ESLint configuration
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Live Demo
+- Soon i will provide the link 
+
+## Installation
+```bash
+git clone https://github.com/mrasmodeuz/skillmaster-frontend.git
+cd skillmaster-frontend
+npm install
+npm run dev
